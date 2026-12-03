@@ -151,3 +151,30 @@ body main {
   max-width: 620px;
   padding-bottom: max(42px, env(safe-area-inset-bottom));
 }
+.soil-entry {
+  border-left: 5px solid var(--accent);
+  background: linear-gradient(180deg, #f4f9f5, #fff);
+}
+.soil-entry h2 {
+  margin-bottom: 6px;
+}
+.soil-entry p {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+.soil-entry-link {
+  display: inline-block;
+  min-height: 44px;
+  line-height: 44px;
+  padding: 0 20px;
+  border-radius: 9px;
+  background: var(--accent);
+  color: #fff !important;
+  font-weight: 700;
+  text-decoration: none;
+}
+.soil-entry-link:active {
+  opacity: 0.85;
+}
